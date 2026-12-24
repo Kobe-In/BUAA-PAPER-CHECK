@@ -1,2 +1,2 @@
-# BUAA-PAPER-CHECK
-This repo is built for checking papers published by BUAAer
+# BUAA-PAPER-REVIEW
+This repo is built for reviewing papers published by BUAAer
